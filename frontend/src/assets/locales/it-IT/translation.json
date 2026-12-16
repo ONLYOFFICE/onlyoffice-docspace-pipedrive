@@ -107,7 +107,7 @@
   "settings.connection.menu-item": "Connessione",
   "user-guide.page.1.title": "Crea stanze",
   "user-guide.page.1.step.1": "Inizia creando una stanza DocSpace direttamente dalla scheda della trattativa in Pipedrive.",
-  "user-guide.page.1.step.2": "Ogni stanza prende automaticamente il nome della trattativa, ad esempio: Trattativa - [nome della trattativa]",
+  "user-guide.page.1.step.2": "Ogni stanza prende automaticamente il nome della trattativa, ad esempio: [nome della trattativa] - Pipedrive ([nome dell'azienda])",
   "user-guide.page.1.step.3": "Questo ti aiuta a mantenere i documenti organizzati e collegati direttamente alla trattativa.",
   "user-guide.page.2.title": "Sincronizza i permessi di accesso",
   "user-guide.page.2.step.1": "Imposta i permessi per ogni partecipante alla stanza. Puoi concedere o limitare l’accesso a membri del team, clienti o collaboratori esterni.",

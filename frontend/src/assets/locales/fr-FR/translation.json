@@ -107,7 +107,7 @@
   "settings.connection.menu-item": "Connexion",
   "user-guide.page.1.title": "Créez des salles",
   "user-guide.page.1.step.1": "Commencez par créer une salle DocSpace directement à partir d'une carte d'affaire dans Pipedrive.",
-  "user-guide.page.1.step.2": "Chaque salle est automatiquement nommée d'après l'affaire, par exemple : Affaire - [nom de l'affaire]",
+  "user-guide.page.1.step.2": "Chaque salle est automatiquement nommée d'après l'affaire, par exemple : [nom de l'affaire] - Pipedrive ([nom de l'entreprise])",
   "user-guide.page.1.step.3": "Vos documents sont ainsi organisés et directement liés à l'affaire",
   "user-guide.page.2.title": "Synchronisez les autorisations d'accès",
   "user-guide.page.2.step.1": "Définissez les autorisations pour chaque participant à la salle. Vous pouvez accorder ou restreindre l'accès aux membres de l'équipe, aux clients ou aux collaborateurs externes.",

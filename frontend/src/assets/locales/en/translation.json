@@ -107,7 +107,7 @@
   "settings.connection.menu-item": "Connection",
   "user-guide.page.1.title": "Create rooms",
   "user-guide.page.1.step.1": "Start by creating a DocSpace room directly from a deal card in Pipedrive.",
-  "user-guide.page.1.step.2": "Each room is automatically named after the deal, for example: Deal - [deal name]",
+  "user-guide.page.1.step.2": "Each room is automatically named after the deal, for example: [deal name] - Pipedrive ([company name])",
   "user-guide.page.1.step.3": "This keeps your documents organized and directly tied to the deal.",
   "user-guide.page.2.title": "Synchronize access permissions",
   "user-guide.page.2.step.1": "Set permissions for each room participant. You can grant or restrict access for team members, clients, or external collaborators.",

@@ -107,7 +107,7 @@
   "settings.connection.menu-item": "接続",
   "user-guide.page.1.title": "ルームを作成",
   "user-guide.page.1.step.1": "まず、Pipedriveの案件カードから直接DocSpaceルームを作成します。",
-  "user-guide.page.1.step.2": "各ルームは自動的に案件名にちなんで名付けられます。例えば：案件 - [案件名]",
+  "user-guide.page.1.step.2": "各ルームは自動的に案件名にちなんで名付けられます。例えば：[案件名] - Pipedrive ([会社名])",
   "user-guide.page.1.step.3": "これにより、あなたの文書は整理され、案件に直接結びつけられます。",
   "user-guide.page.2.title": "アクセス権限を同期する",
   "user-guide.page.2.step.1": "各ルームの参加者に対して権限を設定します。チームメンバー、クライアント、または外部の共同作業者に対してアクセスを許可または制限することができます。",

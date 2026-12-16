@@ -107,7 +107,7 @@
   "settings.connection.menu-item": "Conexão",
   "user-guide.page.1.title": "Criar salas",
   "user-guide.page.1.step.1": "Comece criando uma sala no DocSpace diretamente de um cartão de negócio no Pipedrive.",
-  "user-guide.page.1.step.2": "Cada sala é automaticamente nomeada com o nome do negócio, por exemplo: Negócio - [nome do negócio]",
+  "user-guide.page.1.step.2": "Cada sala é automaticamente nomeada com o nome do negócio, por exemplo: [nome do negócio] - Pipedrive ([nome da empresa])",
   "user-guide.page.1.step.3": "Isso mantém seus documentos organizados e diretamente vinculados ao negócio.",
   "user-guide.page.2.title": "Sincronizar permissões de acesso",
   "user-guide.page.2.step.1": "Defina permissões para cada participante da sala. Você pode conceder ou restringir o acesso a membros da equipe, clientes ou colaboradores externos.",

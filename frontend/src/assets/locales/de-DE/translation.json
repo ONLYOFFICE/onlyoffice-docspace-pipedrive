@@ -107,7 +107,7 @@
   "settings.connection.menu-item": "Verbindung",
   "user-guide.page.1.title": "Räume erstellen",
   "user-guide.page.1.step.1": "Beginnen Sie mit der Erstellung eines DocSpace-Raums direkt aus einer Deal-Karte in Pipedrive.",
-  "user-guide.page.1.step.2": "Jeder Raum wird automatisch nach dem Deal benannt, zum Beispiel: Deal - [Dealname]",
+  "user-guide.page.1.step.2": "Jeder Raum wird automatisch nach dem Deal benannt, zum Beispiel: [Dealname] - Pipedrive ([Firmenname])",
   "user-guide.page.1.step.3": "So bleiben Ihre Dokumente organisiert und direkt mit dem Deal verknüpft.",
   "user-guide.page.2.title": "Zugriffsberechtigungen synchronisieren",
   "user-guide.page.2.step.1": "Legen Sie Berechtigungen für jeden Raumteilnehmer fest. Sie können den Zugriff für Teammitglieder, Kunden oder externe Mitarbeiter gewähren oder einschränken.",

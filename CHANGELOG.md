@@ -3,6 +3,7 @@
 ## [Unreleased]
 ## Changed
 - fixed errors in translations, including the abbreviation of the Virtual Data Room (VDR)
+- the user guide shows the actual format of room names
 
 ## 1.1.0
 ## Added

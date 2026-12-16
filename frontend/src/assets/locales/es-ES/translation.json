@@ -107,7 +107,7 @@
   "settings.connection.menu-item": "Conexión",
   "user-guide.page.1.title": "Crear salas",
   "user-guide.page.1.step.1": "Comienza creando una sala de DocSpace directamente desde una tarjeta de acuerdo en Pipedrive.",
-  "user-guide.page.1.step.2": "Cada sala se nombra automáticamente según el acuerdo, por ejemplo: Acuerdo - [nombre del acuerdo]",
+  "user-guide.page.1.step.2": "Cada sala se nombra automáticamente según el acuerdo, por ejemplo: [nombre del acuerdo] - Pipedrive ([nombre de la empresa])",
   "user-guide.page.1.step.3": "Esto mantiene tus documentos organizados y directamente vinculados al acuerdo.",
   "user-guide.page.2.title": "Sincronizar permisos de acceso",
   "user-guide.page.2.step.1": "Configura permisos para cada participante de la sala. Puedes otorgar o restringir el acceso a miembros del equipo, clientes o colaboradores externos.",
