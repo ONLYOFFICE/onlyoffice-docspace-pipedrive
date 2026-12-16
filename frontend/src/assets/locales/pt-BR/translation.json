@@ -102,7 +102,7 @@
   "settings.connection.subtitle.change": "Altere o endereço ou desconecte seu ONLYOFFICE DocSpace do Pipedrive.",
   "settings.connection.inputs.url.title": "Endereço do ONLYOFFICE DocSpace",
   "settings.connection.inputs.url.description": "Digite a URL do seu DocSpace no campo acima. Por exemplo, https://suaempresa.onlyoffice.com",
-  "settings.connection.inputs.api-key.title": "Chave de API do ONLYOFFICE DocSpace.",
+  "settings.connection.inputs.api-key.title": "Chave de API do ONLYOFFICE DocSpace",
   "settings.connection.inputs.api-key.tooltip": "Antes de conectar o aplicativo, acesse seu DocSpace, crie uma nova chave de API e insira-a aqui. Você pode escolher Permissões (Todas) ou definir acesso restrito com estes escopos necessários para o funcionamento adequado do aplicativo: Perfil (Leitura), Contatos (Escrita) e Salas (Escrita).",
   "settings.connection.menu-item": "Conexão",
   "user-guide.page.1.title": "Criar salas",

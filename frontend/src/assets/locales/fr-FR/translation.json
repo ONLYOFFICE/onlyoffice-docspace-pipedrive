@@ -80,7 +80,7 @@
   "settings.authorization.status.authorized": "Vous vous êtes connecté avec succès à votre compte ONLYOFFICE DocSpace",
   "settings.authorization.inputs.email": "E-mail",
   "settings.authorization.inputs.password": "Mot de passe",
-  "settings.authorization.menu-item": "Authorization",
+  "settings.authorization.menu-item": "Autorisation",
   "settings.authorization.welcome.title": "Bienvenue à DocSpace !",
   "settings.authorization.welcome.option1": "Créer des espaces pour travailler sur les documents de l'affaire",
   "settings.authorization.welcome.option2": "Éditer et collaborer sur des documents, des feuilles de calcul, des présentations, des formulaires et des PDF",

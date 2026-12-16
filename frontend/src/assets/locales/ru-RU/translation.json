@@ -102,7 +102,7 @@
   "settings.connection.subtitle.change": "Измените адрес или отключите свой ONLYOFFICE DocSpace от Pipedrive",
   "settings.connection.inputs.url.title": "Адрес ONLYOFFICE DocSpace",
   "settings.connection.inputs.url.description": "Введите URL-адрес вашего DocSpace в поле выше. Например, https://yourcompany.onlyoffice.com",
-  "settings.connection.inputs.api-key.title": "ONLYOFFICE DocSpace API Ключ",
+  "settings.connection.inputs.api-key.title": "API-ключ ONLYOFFICE DocSpace",
   "settings.connection.inputs.api-key.tooltip": "Перед подключением приложения перейдите в DocSpace, создайте новый ключ API и введите его здесь. Вы можете выбрать «Разрешения» (Все) или ограничить доступ, выбрав следующие области действия для корректной работы приложения: «Профиль» (Чтение), «Контакты» (Запись) и «Комнаты» (Запись).",
   "settings.connection.menu-item": "Соединение",
   "user-guide.page.1.title": "Создать комнаты",
