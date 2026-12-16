@@ -22,7 +22,7 @@ The ONLYOFFICE DocSpace app for Pipedrive lets you create, share, and co-edit do
 
 ONLYOFFICE DocSpace app can be installed via the [Pipedrive Marketplace](https://www.pipedrive.com/en/marketplace/app/onlyoffice-doc-space/4cb3b5d9d19a1918).
 
-The app requires ONLYOFFICE DocSpace 3.0 or later.
+The app requires ONLYOFFICE DocSpace 3.1 or later.
 
 > Please note: Each user needs to install the DocSpace app themselves. The Pipedrive admin is not able to install the app for everyone at once.
 
