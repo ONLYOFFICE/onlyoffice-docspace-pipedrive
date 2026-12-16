@@ -46,7 +46,7 @@
   "docspace.room.type.form-filling-room": "Stanza per la compilazione di moduli",
   "docspace.room.type.collaboration": "Stanza di collaborazione",
   "docspace.room.type.public": "Stanza pubblica",
-  "docspace.room.type.vdr": "Stanza di dati virtuale (VRD)",
+  "docspace.room.type.vdr": "Stanza di dati virtuale (VDR)",
   "docspace.room.type.custom": "Stanza personalizzata",
   "docspace.room.type.form-filling-room.short-description": "Per raccogliere dati tramite moduli PDF",
   "docspace.room.type.collaboration.short-description": "Per modificare documenti insieme al tuo team",

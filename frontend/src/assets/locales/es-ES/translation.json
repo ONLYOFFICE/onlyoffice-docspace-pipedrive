@@ -46,7 +46,7 @@
   "docspace.room.type.form-filling-room": "Sala de rellenado de formularios",
   "docspace.room.type.collaboration": "Sala de colaboración",
   "docspace.room.type.public": "Sala pública",
-  "docspace.room.type.vdr": "Sala de datos virutal (SDV)",
+  "docspace.room.type.vdr": "Sala de datos virtual (SDV)",
   "docspace.room.type.custom": "Sala personalizada",
   "docspace.room.type.form-filling-room.short-description": "Para recopilar datos en formularios PDF",
   "docspace.room.type.collaboration.short-description": "Para coeditar documentos con tu equipo",

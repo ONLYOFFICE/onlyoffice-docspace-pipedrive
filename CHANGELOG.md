@@ -1,5 +1,9 @@
 # Change Log
 
+## [Unreleased]
+## Changed
+- fixed errors in translations, including the abbreviation of the Virtual Data Room (VDR)
+
 ## 1.1.0
 ## Added
 - ability to select room type when creating

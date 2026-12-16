@@ -46,7 +46,7 @@
   "docspace.room.type.form-filling-room": "フォーム記入ルーム",
   "docspace.room.type.collaboration": "コラボレーションルーム",
   "docspace.room.type.public": "パブリックルーム",
-  "docspace.room.type.vdr": "仮装データルーム（VRD）",
+  "docspace.room.type.vdr": "仮想データルーム（VDR）",
   "docspace.room.type.custom": "カスタムルーム",
   "docspace.room.type.form-filling-room.short-description": "PDFフォームでデータを収集するために",
   "docspace.room.type.collaboration.short-description": "チームと文書を共同編集するために",
